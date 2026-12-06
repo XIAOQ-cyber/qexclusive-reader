@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>原型 · 正文与题目连排</title>
+<link rel="stylesheet" href="/style.css" /><link rel="stylesheet" href="/mock/mock.css" />
+<style>
+body{padding-bottom:40px}
+.quiz-divider{
+  display:flex;align-items:center;gap:12px;
+  margin:26px 2px 16px;
+}
+.quiz-divider .line{flex:1;height:1px;background:rgba(125,146,181,.28)}
+.quiz-divider .tag{
+  font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--acc);font-weight:700;white-space:nowrap;
+}
+.extract-note{
+  display:flex;gap:10px;align-items:center;
+  padding:11px 14px;border-radius:14px;
+  background:rgba(42,107,176,.07);
+  border:1px solid rgba(42,107,176,.14);
+  font-size:12.5px;color:var(--tx2);line-height:1.6;margin-bottom:14px;
+}
+.extract-note b{color:var(--acc);font-weight:600}
+.q-source{font-size:11px;color:var(--tx3);letter-spacing:.06em;margin:0 0 6px 4px}
+</style>
+</head><body>
+<div class="bg"><i></i><i></i></div>
+<div id="app">
+  <header id="topbar">
+    <button class="icon-btn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div id="topbarTitle">Reading 1</div>
+  </header>
+  <main id="view">
+    <article class="reader">
+      <h1>Reading 1</h1>
+      <div class="doc-meta">粘贴 · 386 words · 含 5 道题</div>
+
+      <p>She was charged with fraud after she persuaded investors to hand over their savings. The scheme was so intricate that detectives needed months to untangle it. Most of the money had already moved offshore by the time anyone noticed.</p>
+      <p>The investigation began with a single phone call from a woman in Buffalo, New York, who said she had been asked to confirm her account details by someone claiming to be from her bank. Within twenty minutes, the caller had persuaded her to hand over the password she used for everything.</p>
+      <p>Detectives say the pattern is familiar. Fraudsters rarely rely on clever technology; they rely on being trusted. That is why the same advice keeps appearing in every warning: slow down, hang up, and call the number on the back of your card.</p>
+    </article>
+
+    <div class="quiz-divider">
+      <span class="tag">练习 · 5 题</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="extract-note">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2a6bb0" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l2.2 5.4L20 10l-5.8 1.6L12 17l-2.2-5.4L4 10l5.8-1.6z"/></svg>
+      <span>题目由 AI 从你导入的原文中提取，已去掉题号里的答案标记</span>
+    </div>
+
+    <div class="card q-card">
+      <div class="q-head"><span class="q-no">01</span><span class="q-type">细节题</span></div>
+      <div class="q-stem">How did the investigation of the fraud begin?</div>
+      <div class="opt on"><span class="k">A</span><span>With a phone call from a woman in Buffalo.</span></div>
+      <div class="opt"><span class="k">B</span><span>With a warning from the woman's bank.</span></div>
+      <div class="opt"><span class="k">C</span><span>With a report from the detectives' office.</span></div>
+      <div class="opt"><span class="k">D</span><span>With a transfer that the bank refused to process.</span></div>
+    </div>
+
+    <div class="card q-card">
+      <div class="q-head"><span class="q-no">02</span><span class="q-type">推理题</span></div>
+      <div class="q-stem">It can be inferred from Paragraph 3 that the author believes</div>
+      <div class="opt"><span class="k">A</span><span>fraud mostly happens to careless people.</span></div>
+      <div class="opt"><span class="k">B</span><span>the technology behind fraud is hard to stop.</span></div>
+      <div class="opt on"><span class="k">C</span><span>trust, rather than technology, is the real weakness.</span></div>
+      <div class="opt"><span class="k">D</span><span>banks should stop calling their customers.</span></div>
+    </div>
+    <div class="card submit-block">
+      <div class="submit-head">
+        <span class="submit-count">已答 2 / 5</span>
+        <span class="submit-time">08:12</span>
+      </div>
+      <div class="track"><i style="width:40%"></i></div>
+      <button class="btn primary block" style="margin-top:14px">交卷，看结果</button>
+      <div class="submit-hint">还有 3 题没答，可以点上面任意一题补答</div>
+    </div>
+  </main>
+</div>
+
+
+</body></html>

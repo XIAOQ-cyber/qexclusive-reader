@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "name": "qexclusive-reader",
+  "description": "跑在手机上的英语精读助手：导入文章、点词查义、自适应复习",
+  "private": true
+}

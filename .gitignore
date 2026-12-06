@@ -1,0 +1,7 @@
+node_modules/
+voices/
+certs/
+data/
+shots/
+tts-config.json
+*.log

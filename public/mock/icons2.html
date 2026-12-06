@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+  body{margin:0;background:#cfdcea;display:flex;gap:24px;padding:24px}
+  .ic{width:220px;height:220px;border-radius:50px;position:relative;overflow:hidden;display:grid;place-items:center}
+  .q{font-family:'Cormorant Garamond','Noto Serif',Georgia,serif;font-weight:600;line-height:1;letter-spacing:-0.02em;position:relative;z-index:2}
+
+  /* E 柔光 */
+  .e{background:linear-gradient(160deg,#ffffff 0%,#eaf2fb 55%,#dbe8f7 100%)}
+  .e::before{content:'';position:absolute;width:180px;height:180px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.95),rgba(255,255,255,0) 70%);
+    top:8px;left:10px}
+  .e .q{font-size:130px;color:#0f2f5c;transform:translateY(-4px);
+    text-shadow:0 8px 22px rgba(42,107,176,.22)}
+  .e .rule{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);
+    width:64px;height:3px;border-radius:3px;background:rgba(74,144,217,.5)}
+
+  /* F 层叠玻璃 */
+  .f{background:linear-gradient(165deg,#fbfdff,#eef5fd)}
+  .f .layer{position:absolute;width:120px;height:150px;border-radius:18px;
+    background:rgba(255,255,255,.72);border:2.5px solid rgba(42,107,176,.16)}
+  .f .l1{transform:rotate(-10deg) translate(-14px,6px)}
+  .f .l2{transform:rotate(7deg) translate(16px,-4px);background:rgba(255,255,255,.5)}
+  .f .q{font-size:118px;color:#123a6b}
+
+  /* G 印章 */
+  .g{background:linear-gradient(165deg,#ffffff,#f3f8fe)}
+  .g .ring{position:absolute;width:168px;height:168px;border-radius:50%;
+    border:5px solid rgba(42,107,176,.2)}
+  .g .ring::after{content:'';position:absolute;width:14px;height:14px;border-radius:50%;
+    background:#4a90d9;right:-9px;bottom:22px;box-shadow:0 0 0 5px #f3f8fe}
+  .g .q{font-size:104px;color:#0f2f5c}
+
+  /* H Q's */
+  .h{background:linear-gradient(160deg,#f7fbff 0%,#e7f1fb 60%,#d9e8f8 100%)}
+  .h .q{font-size:124px;color:#0f2f5c;transform:translateY(-6px) translateX(-6px)}
+  .h .apost{position:absolute;top:44px;right:56px;width:17px;height:17px;border-radius:50%;
+    background:#4a90d9;box-shadow:0 3px 8px rgba(74,144,217,.45)}
+</style></head><body>
+  <div class="ic e" id="iE"><div class="q">Q</div><div class="rule"></div></div>
+  <div class="ic f" id="iF"><div class="layer l1"></div><div class="layer l2"></div><div class="q">Q</div></div>
+  <div class="ic g" id="iG"><div class="ring"></div><div class="q">Q</div></div>
+  <div class="ic h" id="iH"><div class="q">Q</div><div class="apost"></div></div>
+</body></html>

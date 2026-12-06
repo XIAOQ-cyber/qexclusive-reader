@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+  body{margin:0;background:#cfdcea;display:flex;gap:24px;padding:24px;font-family:'Cormorant Garamond','Noto Serif',Georgia,serif}
+  .ic{width:220px;height:220px;border-radius:48px;position:relative;display:grid;place-items:center;overflow:hidden}
+  .q{font-family:'Cormorant Garamond','Noto Serif',Georgia,serif;font-weight:600;line-height:1;letter-spacing:-0.02em}
+  .rule{position:absolute;left:50%;transform:translateX(-50%);height:1.5px;border-radius:2px}
+
+  /* A 深蓝底 · 白 Q */
+  .a{background:linear-gradient(160deg,#5ba2e8 0%,#3b7cc4 52%,#2a6bb0 100%)}
+  .a .q{font-size:128px;color:#fbfdff;transform:translateY(-6px);text-shadow:0 2px 10px rgba(20,50,90,.25)}
+  .a .rule{bottom:38px;width:58px;background:rgba(255,255,255,.42)}
+
+  /* B 浅蓝底 · 藏青 Q */
+  .b{background:linear-gradient(165deg,#f4f9ff 0%,#e3eefa 60%,#d8e6f6 100%)}
+  .b .q{font-size:128px;color:#0a1e42;transform:translateY(-6px)}
+  .b .rule{bottom:38px;width:58px;background:rgba(42,107,176,.38)}
+  .b::after{content:'';position:absolute;inset:0;border-radius:48px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.9)}
+
+  /* C 白底描边 · Q + 撇 */
+  .c{background:linear-gradient(165deg,#ffffff,#f2f7fd);box-shadow:inset 0 0 0 2px rgba(42,107,176,.2)}
+  .c .q{font-size:124px;color:#123a6b;transform:translateY(-4px)}
+  .c .dot{display:none}
+
+  /* D 极简书页 */
+  .d{background:linear-gradient(160deg,#4a90d9,#2a6bb0)}
+  .d svg{width:118px;height:118px}
+</style></head><body>
+  <div class="ic a" id="iA"><div class="q">Q</div><div class="rule"></div></div>
+  <div class="ic b" id="iB"><div class="q">Q</div><div class="rule"></div></div>
+  <div class="ic c" id="iC"><div class="q">Q</div></div>
+  <div class="ic d" id="iD">
+    <svg viewBox="0 0 100 100" fill="none">
+      <path d="M14 26c12-4 22-3 30 3v43c-8-6-18-7-30-3z" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M86 26c-12-4-22-3-30 3v43c8-6 18-7 30-3z" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M50 32v43" stroke="rgba(255,255,255,.55)" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+</body></html>
