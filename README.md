@@ -107,3 +107,9 @@ python3 tts_server.py  # 仅用于离线神经语音（需 piper-tts）
 ## 说明
 
 个人自用项目，按自己的学习习惯长出来的，不追求通用。欢迎拿去改成自己的版本。
+
+---
+
+## 许可
+
+[MIT](LICENSE) © XIAOQ-cyber
