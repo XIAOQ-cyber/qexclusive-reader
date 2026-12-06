@@ -4,6 +4,16 @@
 
 > 一个自用的英语学习工具：读、查、背、练，不注册、不上传、不联网也能读书。
 
+<p align="center">
+  <a href="https://github.com/XIAOQ-cyber/qexclusive-reader/releases/latest">
+    <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD_APK-v1.0.0-2f8763?style=for-the-badge&logo=android&logoColor=white" alt="下载 APK" />
+  </a>
+  <a href="https://xiaoq-cyber.github.io/qexclusive-reader/">
+    <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%94%A8-Web-2a6bb0?style=for-the-badge&logo=pwa&logoColor=white" alt="在线试用" />
+  </a>
+</p>
+
+
 ---
 
 ## 功能
@@ -34,6 +44,25 @@
 - 手机 ↔ 平板同步（本机服务或 GitHub Gist 私密同步）
 - 备份导出 / 导入
 - 可安装成 PWA，全屏无地址栏，断网也能打开
+
+---
+
+## 安装包（APK）
+
+从 [Releases](https://github.com/XIAOQ-cyber/qexclusive-reader/releases) 下载安装，或直接用[网页版](https://xiaoq-cyber.github.io/qexclusive-reader/)。
+
+APK 是网页版套壳，主要差别：
+
+| 功能 | APK / 网页版 | 本机服务版 |
+|---|---|---|
+| 阅读、点词查义、朗读 | ✅ | ✅ |
+| 词汇、复习、完形填空 | ✅ | ✅ |
+| AI 讲解 / 出题 / 写作 | ✅ 填自己的 Key | ✅ |
+| GitHub Gist 同步 | ✅ | ✅ |
+| 导入网页链接 / 文档 | ❌ | ✅ |
+| 长句真人朗读 | ❌ | ✅ |
+
+需要完整功能就按下面的「本地运行」跑本机服务。
 
 ---
 
