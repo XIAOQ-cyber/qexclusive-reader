@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>原型 · 批改与 AI 分析</title>
+<link rel="stylesheet" href="/style.css" /><link rel="stylesheet" href="/mock/mock.css" />
+<style>body{padding-bottom:40px}</style>
+</head><body>
+<div class="bg"><i></i><i></i></div>
+<div id="app">
+  <header id="topbar">
+    <button class="icon-btn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div id="topbarTitle">练习结果</div>
+  </header>
+  <main id="view">
+    <div class="card score-card">
+      <div class="ring"><i>4/5</i></div>
+      <div class="score-meta">
+        <div class="big">答对 4 题</div>
+        <div class="small">用时 8 分 12 秒 · 正确率 80%<br/>这篇是 CEFR B2 · 大学四级偏上</div>
+      </div>
+    </div>
+
+    <div class="label">AI 分析</div>
+    <div class="card ai-card">
+      <div class="ai-h">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.2 5.4L20 10l-5.8 1.6L12 17l-2.2-5.4L4 10l5.8-1.6z"/></svg>
+        AI 阅卷分析
+      </div>
+      <div class="ai-p">整体读懂了主线，主旨和推理题都对，说明你是"先抓大意再看细节"的读法。丢分集中在细节定位——你凭印象选，没有回原文核。</div>
+      <div class="ai-item"><b>第 2 题</b><span>正确答案是 B，你选了 C。原文写 "most of the money had already moved offshore"，C 的"投资者拒绝配合"文中没有依据。</span></div>
+      <div class="ai-item"><b>薄弱点</b><span>对 already / by the time 这类时间线索不敏感，容易被"看起来合理"的选项带走。</span></div>
+      <div class="ai-item"><b>建议</b><span>做细节题先划题干关键词，回原文找同一句；这篇里的 offshore、untangle、scheme 三个词可加进词库，明天复习。</span></div>
+    </div>
+
+    <div class="label">逐题回顾</div>
+
+    <div class="card rev-card">
+      <div class="rev-head"><span class="rev-mark ok">✓</span><span class="rev-title">01 · 主旨题 · 你选 A</span></div>
+      <div class="rev-exp">文章从头到尾讲一个女人被骗，钱早已转到境外，讲的是"骗局怎么运作"，A 概括得最准。</div>
+    </div>
+
+    <div class="card rev-card">
+      <div class="rev-head"><span class="rev-mark no">×</span><span class="rev-title">02 · 细节题 · 你选 C，正确 B</span></div>
+      <div class="rev-exp">原文：<b>most of the money had already moved offshore by the time anyone noticed</b>。C 属于自行脑补，文中没有"投资者拒绝配合"。</div>
+    </div>
+
+    <div class="card rev-card">
+      <div class="rev-head"><span class="rev-mark ok">✓</span><span class="rev-title">03 · 词义猜测 · 你选 B</span></div>
+      <div class="rev-exp">"a scheme so <b>intricate</b> that detectives needed months"——需要几个月的，只能是"复杂"，complicated 不对。</div>
+    </div>
+
+    <div style="display:flex;gap:9px;margin-top:16px">
+      <button class="btn" style="flex:1">再做一组</button>
+      <button class="btn primary" style="flex:1">回到文章</button>
+    </div>
+  </main>
+</div>
+</body></html>

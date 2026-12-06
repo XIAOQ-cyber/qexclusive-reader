@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+  body{margin:0;background:#dfe9f6;font-family:system-ui;padding:16px}
+  .stage{position:relative;height:140px;margin-bottom:16px;border-radius:16px;overflow:hidden;
+     background:linear-gradient(120deg,#9ecdfa,#c4defa 40%,#e9f2fc);}
+  .stage::after{content:'BACKGROUND TEXT FOR BLUR TEST';position:absolute;left:10px;bottom:8px;color:#3d5788;font-size:11px;letter-spacing:.2em;opacity:.6}
+  .card{position:absolute;inset:12px 12px 12px 60px;border-radius:14px;
+    background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.85);
+    box-shadow:0 6px 20px rgba(90,120,170,.2);
+    display:flex;align-items:center;padding:0 14px;font-size:15px;color:#0a1e42;font-weight:600}
+  /* A: 同一元素上 filter + backdrop-filter */
+  .a{backdrop-filter:blur(14px) saturate(1.4);filter:blur(3px)}
+  /* B: 玻璃层放子元素，filter 在父层 */
+  .b{filter:blur(3px)}
+  .b .glass{position:absolute;inset:0;border-radius:14px;backdrop-filter:blur(14px) saturate(1.4);background:rgba(255,255,255,.35)}
+  .b span{position:relative;z-index:2}
+  /* C: 内容单独模糊，卡片本体保持毛玻璃 */
+  .c{backdrop-filter:blur(14px) saturate(1.4)}
+  .c span{filter:blur(3px);display:inline-block}
+  /* D: 内容模糊 + 卡片轻微模糊（无 backdrop 冲突：背景层用半透明白） */
+  .d{backdrop-filter:blur(14px) saturate(1.4);background:rgba(255,255,255,.55)}
+  .d span{filter:blur(3px);display:inline-block;opacity:.9}
+</style></head><body>
+  <div class="stage"><div class="card a">A：同元素 filter+backdrop</div></div>
+  <div class="stage"><div class="card b"><div class="glass"></div><span>B：玻璃子层 + 父层 filter</span></div></div>
+  <div class="stage"><div class="card c">C：卡片毛玻璃，只模糊文字</div></div>
+  <div class="stage"><div class="card d"><span>D：毛玻璃卡片 + 文字模糊</span></div></div>
+</body></html>
